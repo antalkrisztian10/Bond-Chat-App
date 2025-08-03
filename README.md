@@ -1,69 +1,65 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Bond Chat App
 
-Currently, two official plugins are available:
+Bond is a modern, real-time chat application built with React, TypeScript, Tailwind CSS, and Firebase. Designed for speed, security, and a beautiful user experience, Bond lets you chat, share files, manage friends, and more—all in a clean, responsive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Real-Time Messaging: Instantly chat with friends using Firebase.
+- Friend System: Add, accept, and manage friend requests.
+- Profile Pictures: Upload, update, and display avatars everywhere.
+- File Sharing: Securely send images, PDFs, and other files.
+- Notifications: Get notified for friend requests and important updates.
+- Responsive Design: Works great on both mobile and desktop.
+- Customizable Settings: Change your profile, password, and avatar.
+- Firebase Auth: Secure authentication and user management.
+- Modern UI: Built with Tailwind CSS, shadcn/ui, and a custom Bond theme.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## 🛠️ Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Frontend: React, TypeScript, Tailwind CSS, shadcn/ui
+- Backend: Firebase (Firestore, Auth, Realtime Database, Storage)
+- State Management: React Context, custom hooks
+- Deployment: Firebase Hosting
+# 📦 Installation & Local Setup
+
+1. Clone the Repository
 ```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+git clone https://github.com/yourusername/bond-chatapp.git
+cd bond-chatapp
 ```
+2. Install Dependencies
+```
+npm install
+```
+3. Configure Firebase
+- Open src/firebase.ts.
+- Replace the placeholder Firebase config with your own Firebase project credentials.
+
+4. Run the App Locally
+```
+npm run dev
+```
+5. Visit
+- Open http://localhost:5173 (or your configured port).
+
+
+## Screenshots
+- Login Page
+![](https://github.com/antalkrisztian10/Bond-Chat-App/blob/main/screenshots/login.png?raw=true)
+- Register Page
+![](https://github.com/antalkrisztian10/Bond-Chat-App/blob/main/screenshots/register.png?raw=true)
+- Main Chat
+![](https://github.com/antalkrisztian10/Bond-Chat-App/blob/main/screenshots/main-chat.png?raw=true)
+- User Profile
+![](https://github.com/antalkrisztian10/Bond-Chat-App/blob/main/screenshots/user-profile.png?raw=true)
+
+# 📄 License
+
+MIT
+
+
+## ✨ Credits
+Developed by Antal Krisztian Attila.
